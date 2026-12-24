@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "🔒 Problema de seguridad"
+    url: "https://github.com/Chizhevsky-Foundation/FTRT-Scientific-Validation/blob/main/SECURITY.md"
+    about: "No lo abras como issue público: sigue la política de seguridad."
+  - name: "📖 Estado real de la ciencia"
+    url: "https://github.com/Chizhevsky-Foundation/FTRT-Scientific-Validation#estado-real-diciembre-de-2026"
+    about: "Antes de citar resultados, lee qué se sostiene y qué cayó."

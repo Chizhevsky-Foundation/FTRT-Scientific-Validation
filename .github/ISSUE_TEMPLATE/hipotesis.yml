@@ -1,0 +1,39 @@
+name: "🔬 Hipótesis, contraste o afinación"
+description: "Proponer una definición, un contraste o una refutación. Crear para refutar."
+title: "[hipótesis] "
+labels: ["ciencia"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Aquí no compramos ideologías: las construimos y las ponemos a prueba.
+        Una propuesta fuerte trae definición cerrada y criterio de refutación
+        escritos **antes** de mirar los datos nuevos.
+  - type: textarea
+    id: hipotesis
+    attributes:
+      label: "Hipótesis con signo"
+      description: "Qué esperas encontrar y en qué dirección, en una o dos frases."
+    validations:
+      required: true
+  - type: textarea
+    id: definicion
+    attributes:
+      label: "Definición cerrada"
+      description: "Fórmula, efemérides, conjunto de planetas, normalización, observable y ventana temporal."
+    validations:
+      required: true
+  - type: textarea
+    id: refutacion
+    attributes:
+      label: "Qué resultado la refutaría"
+      description: "El criterio que, si sale, aceptas que la hipótesis en esta forma cae."
+    validations:
+      required: true
+  - type: textarea
+    id: datos
+    attributes:
+      label: "Datos y controles"
+      description: "Fuentes (NOAA, NASA DONKI, SILSO, JPL…), controles y corrección por comparaciones múltiples."
+    validations:
+      required: true

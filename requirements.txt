@@ -1,5 +1,5 @@
 # FTRT Scientific Validation - Python Dependencies
-# Python 3.8+
+# Python 3.12+ (suelo tras fusionar el PR #8: numpy 2.5.5 exige 3.12-3.15)
 
 # Core scientific libraries
 numpy>=2.5.5

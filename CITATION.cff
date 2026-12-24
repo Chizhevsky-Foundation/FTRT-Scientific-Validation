@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Si usas este trabajo, cítalo así. Compartir sin propiedad: la cita es reconocimiento, no permiso."
+title: "FTRT — Validación científica de las Fuerzas de Marea Relativas Totales"
+abstract: >-
+  Contraste reproducible de la hipótesis de que las configuraciones
+  planetarias, medidas como marea gravitatoria sobre el Sol (índice
+  FTRT con efemérides JPL DE440s), se relacionan con grandes tormentas
+  solares. Incluye definición cerrada escalar/vectorial/tensorial,
+  detector de geometría planetaria y contrastes preregistrados con
+  resultados honestos: lo que se sostiene y lo que cae.
+authors:
+  - family-names: "Cabeza Durán"
+    given-names: "Benjamín"
+    alias: "MechMind"
+repository-code: "https://github.com/Chizhevsky-Foundation/FTRT-Scientific-Validation"
+license: MIT
+keywords:
+  - heliobiología
+  - FTRT
+  - marea planetaria
+  - baricentro solar
+  - actividad solar
+  - Chizhevsky
+  - reproducibilidad
