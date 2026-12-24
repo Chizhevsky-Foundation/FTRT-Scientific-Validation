@@ -1,0 +1,31 @@
+# Dependabot: actualizaciones agrupadas y con límite bajo, para que la
+# primera pasada no abra una ráfaga de PRs sueltos.
+version: 2
+updates:
+  # Dependencias Python de requirements.txt (raíz del repositorio)
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 3
+    groups:
+      python-dependencies:
+        patterns:
+          - "*"
+    commit-message:
+      prefix: "chore(deps)"
+
+  # Acciones de GitHub Actions (el directorio es siempre la raíz).
+  # Aún no hay workflows propios en .github/workflows/; en cuanto entren,
+  # Dependabot los vigilará sin tocar esta configuración.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 2
+    groups:
+      github-actions:
+        patterns:
+          - "*"
+    commit-message:
+      prefix: "chore(deps)"

@@ -66,3 +66,14 @@ docs/_templates/
 # OS
 Thumbs.db
 .DS_Store
+
+# Instaladores y artefactos locales grandes
+# (el Miniforge ya versionado no se toca en este PR; esto evita que entren más)
+Miniforge*.sh
+
+# Descargas de datos y efemérides (se regeneran; no versionar)
+datos_donki/
+*.bsp
+
+# Secretos locales (p. ej. clave de NASA DONKI)
+.env
