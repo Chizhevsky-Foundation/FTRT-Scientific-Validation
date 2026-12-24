@@ -66,3 +66,7 @@ docs/_templates/
 # OS
 Thumbs.db
 .DS_Store
+
+# Caché cruda DONKI del detector de geometría (descargable, se regenera
+# al ejecutar src/geometria/contraste_donki.py; ver docs/geometria/README.md)
+data/geometria/datos_donki/
