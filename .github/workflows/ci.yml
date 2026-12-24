@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias mínimas del cálculo reproducible
+        run: pip install skyfield numpy scipy pyyaml
+
+      - name: Compilar el código Python
+        run: python -m compileall -q src run_ftrt.py
+
+      - name: Validar notebooks (JSON) y configuración de Dependabot (YAML)
+        run: |
+          python - <<'PY'
+          import glob, json
+          import yaml
+
+          for path in glob.glob("**/*.ipynb", recursive=True):
+              with open(path, encoding="utf-8") as fh:
+                 json.load(fh)
+              print("notebook OK:", path)
+
+          with open(".github/dependabot.yml", encoding="utf-8") as fh:
+              config = yaml.safe_load(fh)
+          assert config["version"] == 2 and config["updates"]
+          print("dependabot.yml OK")
+          PY
