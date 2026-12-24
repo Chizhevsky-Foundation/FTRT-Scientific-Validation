@@ -1,0 +1,544 @@
+{
+  "n_eventos": 210,
+  "n_controles": 630,
+  "controles_unicos": 537,
+  "dist_mediana_dias": 332,
+  "dist_rango": [
+    30,
+    365
+  ],
+  "variables": {
+    "T": {
+      "media_evento": 0.024579005587198197,
+      "media_control": 0.023524023783998052,
+      "dif_emparejada": 0.0010549818032001494,
+      "d_pareada": 0.2279361755260769,
+      "auc": 0.5816855631141346,
+      "p_permutacion": 0.0014499275036248187,
+      "p_bonferroni4": 0.005799710014499275
+    },
+    "C": {
+      "media_evento": 0.6657735283971687,
+      "media_control": 0.6824594767995644,
+      "dif_emparejada": -0.016685948402395824,
+      "d_pareada": -0.1314066059609085,
+      "auc": 0.45749811035525323,
+      "p_permutacion": 0.057147142642867854,
+      "p_bonferroni4": 0.22858857057147142
+    },
+    "fig_tension": {
+      "media_evento": 0.5666666666666667,
+      "media_control": 0.43174603174603177,
+      "dif_emparejada": 0.13492063492063497,
+      "d_pareada": 0.22976607007852096,
+      "auc": 0.5674603174603174,
+      "p_permutacion": 0.000999950002499875,
+      "p_bonferroni4": 0.0039998000099995
+    },
+    "fig_alineacion": {
+      "media_evento": 0.7047619047619048,
+      "media_control": 0.6238095238095238,
+      "dif_emparejada": 0.08095238095238097,
+      "d_pareada": 0.1474960073952854,
+      "auc": 0.5404761904761904,
+      "p_permutacion": 0.03064846757662117,
+      "p_bonferroni4": 0.12259387030648468
+    },
+    "T_pct": {
+      "media_evento": 53.56091030789826,
+      "media_control": 45.29953145917002,
+      "dif_emparejada": 8.261378848728246,
+      "d_pareada": 0.2450623142634671,
+      "auc": 0.5816326530612245,
+      "p_permutacion": 0.00034998250087495624,
+      "p_bonferroni4": null
+    },
+    "T_nucleo4": {
+      "media_evento": 0.01305088957974123,
+      "media_control": 0.012955269085963563,
+      "dif_emparejada": 9.56204937776707e-05,
+      "d_pareada": 0.02977413857228194,
+      "auc": 0.5243008314436886,
+      "p_permutacion": 0.6694165291735413,
+      "p_bonferroni4": null
+    },
+    "FTRT_V": {
+      "media_evento": 0.010270714311869636,
+      "media_control": 0.009998844518270794,
+      "dif_emparejada": 0.0002718697935988428,
+      "d_pareada": 0.03413942406747835,
+      "auc": 0.51421768707483,
+      "p_permutacion": 0.623868806559672,
+      "p_bonferroni4": null
+    },
+    "desfile": {
+      "media_evento": 0.5428571428571428,
+      "media_control": 0.4031746031746032,
+      "dif_emparejada": 0.13968253968253969,
+      "d_pareada": 0.23561076070954287,
+      "auc": 0.5698412698412698,
+      "p_permutacion": 0.0012999350032498376,
+      "p_bonferroni4": null
+    },
+    "gran_trigono": {
+      "media_evento": 0.2761904761904762,
+      "media_control": 0.23492063492063492,
+      "dif_emparejada": 0.04126984126984128,
+      "d_pareada": 0.07427129801659255,
+      "auc": 0.5206349206349207,
+      "p_permutacion": 0.264036798160092,
+      "p_bonferroni4": null
+    },
+    "n_T_cuadratura": {
+      "media_evento": 1.0714285714285714,
+      "media_control": 0.7714285714285715,
+      "dif_emparejada": 0.30000000000000004,
+      "d_pareada": 0.17743924166774497,
+      "auc": 0.576530612244898,
+      "p_permutacion": 0.009299535023248838,
+      "p_bonferroni4": null
+    },
+    "n_gran_cruz": {
+      "media_evento": 0.06190476190476191,
+      "media_control": 0.05238095238095238,
+      "dif_emparejada": 0.009523809523809525,
+      "d_pareada": 0.025334029388955417,
+      "auc": 0.5076946334089191,
+      "p_permutacion": 0.7381130943452827,
+      "p_bonferroni4": null
+    }
+  },
+  "sensibilidades": {
+    "T_ventana15": {
+      "dif": 0.0007555493482698232,
+      "p": 0.00439978001099945
+    },
+    "C_ventana15": {
+      "dif": -0.012247621112912268,
+      "p": 0.10549472526373681
+    },
+    "fig_tension_orbe4": {
+      "dif": 0.15714285714285714,
+      "p": 4.999750012499375e-05
+    },
+    "fig_tension_orbe10": {
+      "dif": 0.08095238095238097,
+      "p": 0.04189790510474476
+    }
+  },
+  "logistica_ssn": {
+    "T_std": {
+      "coef": 0.3902555681346464,
+      "p": 0.015072222620218147
+    },
+    "C_std": {
+      "coef": 0.2439158456612812,
+      "p": 0.12708476753973572
+    },
+    "fig_tension": {
+      "coef": 0.5899810678086678,
+      "p": 0.00047064030088562163
+    },
+    "ssn_std": {
+      "coef": 0.28582998256540887,
+      "p": 0.0013655275836156101
+    },
+    "sin_mes": {
+      "coef": 0.06811556987145857,
+      "p": 0.5691348823248114
+    },
+    "cos_mes": {
+      "coef": -0.08627724787616527,
+      "p": 0.45862028708886593
+    }
+  },
+  "secundarios": {
+    "solo_GST": {
+      "n_eventos": 138,
+      "n_controles": 414,
+      "controles_unicos": 392,
+      "dist_mediana_dias": 333,
+      "dist_rango": [
+        30,
+        365
+      ],
+      "variables": {
+        "T": {
+          "media_evento": 0.024051042728228295,
+          "media_control": 0.023523124955816505,
+          "dif_emparejada": 0.0005279177724117905,
+          "d_pareada": 0.10787660947032675,
+          "auc": 0.5409052720016804,
+          "p_permutacion": 0.20373981300934954,
+          "p_bonferroni4": 0.8149592520373982
+        },
+        "C": {
+          "media_evento": 0.670450374019189,
+          "media_control": 0.6843496853936434,
+          "dif_emparejada": -0.013899311374454226,
+          "d_pareada": -0.10751334606425077,
+          "auc": 0.46408317580340264,
+          "p_permutacion": 0.2087395630218489,
+          "p_bonferroni4": 0.8349582520873956
+        },
+        "fig_tension": {
+          "media_evento": 0.572463768115942,
+          "media_control": 0.4106280193236715,
+          "dif_emparejada": 0.16183574879227056,
+          "d_pareada": 0.28256105128305126,
+          "auc": 0.5809178743961353,
+          "p_permutacion": 0.0015499225038748063,
+          "p_bonferroni4": 0.006199690015499225
+        },
+        "fig_alineacion": {
+          "media_evento": 0.644927536231884,
+          "media_control": 0.6207729468599034,
+          "dif_emparejada": 0.024154589371980693,
+          "d_pareada": 0.041822968070618444,
+          "auc": 0.5120772946859904,
+          "p_permutacion": 0.5908204589770512,
+          "p_bonferroni4": 1.0
+        },
+        "T_pct": {
+          "media_evento": 49.377582794947905,
+          "media_control": 45.24498962031702,
+          "dif_emparejada": 4.13259317463089,
+          "d_pareada": 0.11899575135711511,
+          "auc": 0.5409315269901281,
+          "p_permutacion": 0.16694165291735413,
+          "p_bonferroni4": null
+        },
+        "T_nucleo4": {
+          "media_evento": 0.012757433814212358,
+          "media_control": 0.012988388970670294,
+          "dif_emparejada": -0.00023095515645793813,
+          "d_pareada": -0.06798427943940101,
+          "auc": 0.4901981376461528,
+          "p_permutacion": 0.4286785660716964,
+          "p_bonferroni4": null
+        },
+        "FTRT_V": {
+          "media_evento": 0.010169444074758284,
+          "media_control": 0.01023264320927322,
+          "dif_emparejada": -6.319913451493592e-05,
+          "d_pareada": -0.008046291950117702,
+          "auc": 0.49264860323461457,
+          "p_permutacion": 0.9268536573171341,
+          "p_bonferroni4": null
+        },
+        "desfile": {
+          "media_evento": 0.4855072463768116,
+          "media_control": 0.4251207729468599,
+          "dif_emparejada": 0.06038647342995171,
+          "d_pareada": 0.0992463636035745,
+          "auc": 0.5301932367149759,
+          "p_permutacion": 0.23063846807659616,
+          "p_bonferroni4": null
+        },
+        "gran_trigono": {
+          "media_evento": 0.2753623188405797,
+          "media_control": 0.20772946859903382,
+          "dif_emparejada": 0.06763285024154592,
+          "d_pareada": 0.12020692038716145,
+          "auc": 0.533816425120773,
+          "p_permutacion": 0.14739263036848158,
+          "p_bonferroni4": null
+        },
+        "n_T_cuadratura": {
+          "media_evento": 1.0724637681159421,
+          "media_control": 0.785024154589372,
+          "dif_emparejada": 0.2874396135265701,
+          "d_pareada": 0.16368171559032055,
+          "auc": 0.5908685150178534,
+          "p_permutacion": 0.05689715514224289,
+          "p_bonferroni4": null
+        },
+        "n_gran_cruz": {
+          "media_evento": 0.028985507246376812,
+          "media_control": 0.06038647342995169,
+          "dif_emparejada": -0.03140096618357488,
+          "d_pareada": -0.08462276596447078,
+          "auc": 0.49144962542883147,
+          "p_permutacion": 0.3767811609419529,
+          "p_bonferroni4": null
+        }
+      },
+      "sensibilidades": {
+        "T_ventana15": {
+          "dif": 0.00013352923534754147,
+          "p": 0.6972151392430378
+        },
+        "C_ventana15": {
+          "dif": -0.003165112252077661,
+          "p": 0.7445127743612819
+        },
+        "fig_tension_orbe4": {
+          "dif": 0.18115942028985507,
+          "p": 9.99950002499875e-05
+        },
+        "fig_tension_orbe10": {
+          "dif": 0.0917874396135266,
+          "p": 0.060446977651117444
+        }
+      }
+    },
+    "solo_FLR_X": {
+      "n_eventos": 76,
+      "n_controles": 228,
+      "controles_unicos": 193,
+      "dist_mediana_dias": 328,
+      "dist_rango": [
+        30,
+        365
+      ],
+      "variables": {
+        "T": {
+          "media_evento": 0.025715634228706614,
+          "media_control": 0.023420917300932126,
+          "dif_emparejada": 0.0022947169277744914,
+          "d_pareada": 0.44663215253699834,
+          "auc": 0.6759579870729455,
+          "p_permutacion": 0.00014999250037498125,
+          "p_bonferroni4": 0.000599970001499925
+        },
+        "C": {
+          "media_evento": 0.6558484220108214,
+          "media_control": 0.6886638732344923,
+          "dif_emparejada": -0.032815451223670966,
+          "d_pareada": -0.24303619401225815,
+          "auc": 0.4155124653739612,
+          "p_permutacion": 0.03784810759462027,
+          "p_bonferroni4": 0.15139243037848107
+        },
+        "fig_tension": {
+          "media_evento": 0.5263157894736842,
+          "media_control": 0.42105263157894735,
+          "dif_emparejada": 0.10526315789473684,
+          "d_pareada": 0.17786283395390307,
+          "auc": 0.5526315789473685,
+          "p_permutacion": 0.13874306284685767,
+          "p_bonferroni4": 0.5549722513874307
+        },
+        "fig_alineacion": {
+          "media_evento": 0.8289473684210527,
+          "media_control": 0.6491228070175439,
+          "dif_emparejada": 0.17982456140350878,
+          "d_pareada": 0.3157884849619882,
+          "auc": 0.5899122807017544,
+          "p_permutacion": 0.008949552522373882,
+          "p_bonferroni4": 0.035798210089495526
+        },
+        "T_pct": {
+          "media_evento": 62.4062037624181,
+          "media_control": 44.5774325371662,
+          "dif_emparejada": 17.828771225251888,
+          "d_pareada": 0.4817650383929706,
+          "auc": 0.675525161588181,
+          "p_permutacion": 9.99950002499875e-05,
+          "p_bonferroni4": null
+        },
+        "T_nucleo4": {
+          "media_evento": 0.013709618545421468,
+          "media_control": 0.012971938128840049,
+          "dif_emparejada": 0.0007376804165814203,
+          "d_pareada": 0.2233120882977111,
+          "auc": 0.5919321329639889,
+          "p_permutacion": 0.05449727513624319,
+          "p_bonferroni4": null
+        },
+        "FTRT_V": {
+          "media_evento": 0.010381730809683135,
+          "media_control": 0.009574250519056677,
+          "dif_emparejada": 0.0008074802906264606,
+          "d_pareada": 0.0996606033420629,
+          "auc": 0.5484187442289935,
+          "p_permutacion": 0.3855807209639518,
+          "p_bonferroni4": null
+        },
+        "desfile": {
+          "media_evento": 0.6447368421052632,
+          "media_control": 0.3991228070175439,
+          "dif_emparejada": 0.2456140350877193,
+          "d_pareada": 0.38359379728730103,
+          "auc": 0.6228070175438597,
+          "p_permutacion": 0.0016499175041247937,
+          "p_bonferroni4": null
+        },
+        "gran_trigono": {
+          "media_evento": 0.3026315789473684,
+          "media_control": 0.25877192982456143,
+          "dif_emparejada": 0.04385964912280703,
+          "d_pareada": 0.07535272275505678,
+          "auc": 0.5219298245614035,
+          "p_permutacion": 0.4817259137043148,
+          "p_bonferroni4": null
+        },
+        "n_T_cuadratura": {
+          "media_evento": 1.013157894736842,
+          "media_control": 0.6973684210526315,
+          "dif_emparejada": 0.31578947368421056,
+          "d_pareada": 0.18843192379793947,
+          "auc": 0.5562096029547553,
+          "p_permutacion": 0.10119494025298735,
+          "p_bonferroni4": null
+        },
+        "n_gran_cruz": {
+          "media_evento": 0.11842105263157894,
+          "media_control": 0.039473684210526314,
+          "dif_emparejada": 0.07894736842105264,
+          "d_pareada": 0.19065742812844425,
+          "auc": 0.5350877192982456,
+          "p_permutacion": 0.09159542022898855,
+          "p_bonferroni4": null
+        }
+      },
+      "sensibilidades": {
+        "T_ventana15": {
+          "dif": 0.0019828020623957614,
+          "p": 9.99950002499875e-05
+        },
+        "C_ventana15": {
+          "dif": -0.03305225147700754,
+          "p": 0.012749362531873407
+        },
+        "fig_tension_orbe4": {
+          "dif": 0.16666666666666669,
+          "p": 0.007299635018249088
+        },
+        "fig_tension_orbe10": {
+          "dif": 0.08333333333333334,
+          "p": 0.19534023298835057
+        }
+      }
+    },
+    "CME_1000": {
+      "n_eventos": 310,
+      "n_controles": 930,
+      "controles_unicos": 723,
+      "dist_mediana_dias": 334,
+      "dist_rango": [
+        30,
+        365
+      ],
+      "variables": {
+        "T": {
+          "media_evento": 0.024542872793376747,
+          "media_control": 0.023869480592970307,
+          "dif_emparejada": 0.0006733922004064424,
+          "d_pareada": 0.1360493388190553,
+          "auc": 0.554474505723205,
+          "p_permutacion": 0.014799260036998151,
+          "p_bonferroni4": 0.059197040147992604
+        },
+        "C": {
+          "media_evento": 0.6714207453584273,
+          "media_control": 0.677414220175465,
+          "dif_emparejada": -0.005993474817037708,
+          "d_pareada": -0.045608153597211404,
+          "auc": 0.4843565730142213,
+          "p_permutacion": 0.4231288435578221,
+          "p_bonferroni4": 1.0
+        },
+        "fig_tension": {
+          "media_evento": 0.4290322580645161,
+          "media_control": 0.41935483870967744,
+          "dif_emparejada": 0.009677419354838738,
+          "d_pareada": 0.01572895098595228,
+          "auc": 0.5048387096774194,
+          "p_permutacion": 0.7575621218939053,
+          "p_bonferroni4": 1.0
+        },
+        "fig_alineacion": {
+          "media_evento": 0.7483870967741936,
+          "media_control": 0.6150537634408603,
+          "dif_emparejada": 0.13333333333333333,
+          "d_pareada": 0.23406672989246716,
+          "auc": 0.5666666666666667,
+          "p_permutacion": 0.00014999250037498125,
+          "p_bonferroni4": 0.000599970001499925
+        },
+        "T_pct": {
+          "media_evento": 53.58547091592174,
+          "media_control": 48.15606512069784,
+          "dif_emparejada": 5.429405795223905,
+          "d_pareada": 0.15866567395081263,
+          "auc": 0.5545091918140825,
+          "p_permutacion": 0.005449727513624319,
+          "p_bonferroni4": null
+        },
+        "T_nucleo4": {
+          "media_evento": 0.013352696538500868,
+          "media_control": 0.013245122989484399,
+          "dif_emparejada": 0.00010757354901646943,
+          "d_pareada": 0.03230693276096321,
+          "auc": 0.5221713492889352,
+          "p_permutacion": 0.5663216839158042,
+          "p_bonferroni4": null
+        },
+        "FTRT_V": {
+          "media_evento": 0.010761032288686878,
+          "media_control": 0.009788936815121477,
+          "dif_emparejada": 0.0009720954735654018,
+          "d_pareada": 0.1210771223003046,
+          "auc": 0.5521817551161984,
+          "p_permutacion": 0.03224838758062097,
+          "p_bonferroni4": null
+        },
+        "desfile": {
+          "media_evento": 0.5967741935483871,
+          "media_control": 0.42258064516129035,
+          "dif_emparejada": 0.1741935483870968,
+          "d_pareada": 0.2897181218636284,
+          "auc": 0.5870967741935483,
+          "p_permutacion": 4.999750012499375e-05,
+          "p_bonferroni4": null
+        },
+        "gran_trigono": {
+          "media_evento": 0.2129032258064516,
+          "media_control": 0.1989247311827957,
+          "dif_emparejada": 0.013978494623655927,
+          "d_pareada": 0.026285969750649157,
+          "auc": 0.5069892473118279,
+          "p_permutacion": 0.6230688465576721,
+          "p_bonferroni4": null
+        },
+        "n_T_cuadratura": {
+          "media_evento": 0.7258064516129032,
+          "media_control": 0.7580645161290323,
+          "dif_emparejada": -0.032258064516129,
+          "d_pareada": -0.02093778571445428,
+          "auc": 0.49986125563648975,
+          "p_permutacion": 0.7267136643167842,
+          "p_bonferroni4": null
+        },
+        "n_gran_cruz": {
+          "media_evento": 0.025806451612903226,
+          "media_control": 0.026881720430107527,
+          "dif_emparejada": -0.0010752688172042993,
+          "d_pareada": -0.004146679679370501,
+          "auc": 0.5026066597294485,
+          "p_permutacion": 0.9939503024848757,
+          "p_bonferroni4": null
+        }
+      },
+      "sensibilidades": {
+        "T_ventana15": {
+          "dif": 0.000573733416560127,
+          "p": 0.0087995600219989
+        },
+        "C_ventana15": {
+          "dif": -0.0054971714300038,
+          "p": 0.3576321183940803
+        },
+        "fig_tension_orbe4": {
+          "dif": 0.07526881720430109,
+          "p": 0.007499625018749062
+        },
+        "fig_tension_orbe10": {
+          "dif": -0.02688172043010748,
+          "p": 0.46192690365481726
+        }
+      }
+    }
+  }
+}

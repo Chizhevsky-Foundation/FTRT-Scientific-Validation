@@ -1,0 +1,566 @@
+[
+  {
+    "fecha": "1859-09-01",
+    "etiqueta_repo": "GRAND_CROSS (Carrington)",
+    "longitudes": {
+      "Mercurio": 352.5,
+      "Venus": 143.3,
+      "Tierra": 340.4,
+      "Marte": 138.9,
+      "Júpiter": 101.2,
+      "Saturno": 138.7,
+      "Urano": 66.6,
+      "Neptuno": 357.6
+    },
+    "aspectos_orbe6": [
+      {
+        "par": [
+          "Mercurio",
+          "Neptuno"
+        ],
+        "aspecto": "conjunción",
+        "separacion": 5.0,
+        "orbe": 5.0
+      },
+      {
+        "par": [
+          "Venus",
+          "Marte"
+        ],
+        "aspecto": "conjunción",
+        "separacion": 4.4,
+        "orbe": 4.4
+      },
+      {
+        "par": [
+          "Venus",
+          "Saturno"
+        ],
+        "aspecto": "conjunción",
+        "separacion": 4.6,
+        "orbe": 4.6
+      },
+      {
+        "par": [
+          "Tierra",
+          "Júpiter"
+        ],
+        "aspecto": "trígono",
+        "separacion": 120.8,
+        "orbe": 0.8
+      },
+      {
+        "par": [
+          "Tierra",
+          "Urano"
+        ],
+        "aspecto": "cuadratura",
+        "separacion": 86.2,
+        "orbe": 3.8
+      },
+      {
+        "par": [
+          "Marte",
+          "Saturno"
+        ],
+        "aspecto": "conjunción",
+        "separacion": 0.2,
+        "orbe": 0.2
+      }
+    ],
+    "figuras": [
+      {
+        "figura": "desfile",
+        "planetas": [
+          "Urano",
+          "Júpiter",
+          "Saturno",
+          "Marte",
+          "Venus"
+        ],
+        "n_planetas": 5,
+        "arco_grados": 76.7
+      }
+    ],
+    "tension": 0.022151,
+    "pares_tension_top": [
+      {
+        "peso": 0.004814,
+        "par": [
+          "Mercurio",
+          "Júpiter"
+        ],
+        "separacion": 108.7
+      },
+      {
+        "peso": 0.004727,
+        "par": [
+          "Venus",
+          "Júpiter"
+        ],
+        "separacion": 42.1
+      },
+      {
+        "peso": 0.004036,
+        "par": [
+          "Tierra",
+          "Júpiter"
+        ],
+        "separacion": 120.8
+      },
+      {
+        "peso": 0.002432,
+        "par": [
+          "Mercurio",
+          "Venus"
+        ],
+        "separacion": 150.8
+      },
+      {
+        "peso": 0.001357,
+        "par": [
+          "Venus",
+          "Tierra"
+        ],
+        "separacion": 162.9
+      }
+    ]
+  },
+  {
+    "fecha": "2003-10-29",
+    "etiqueta_repo": "TRIANGLE / cuadratura Tierra-Venus-Júpiter (Halloween)",
+    "longitudes": {
+      "Mercurio": 224.1,
+      "Venus": 260.7,
+      "Tierra": 35.6,
+      "Marte": 13.7,
+      "Júpiter": 154.2,
+      "Saturno": 97.3,
+      "Urano": 331.5,
+      "Neptuno": 312.2
+    },
+    "aspectos_orbe6": [
+      {
+        "par": [
+          "Mercurio",
+          "Neptuno"
+        ],
+        "aspecto": "cuadratura",
+        "separacion": 88.1,
+        "orbe": 1.9
+      },
+      {
+        "par": [
+          "Tierra",
+          "Júpiter"
+        ],
+        "aspecto": "trígono",
+        "separacion": 118.6,
+        "orbe": 1.4
+      },
+      {
+        "par": [
+          "Tierra",
+          "Saturno"
+        ],
+        "aspecto": "sextil",
+        "separacion": 61.7,
+        "orbe": 1.7
+      },
+      {
+        "par": [
+          "Tierra",
+          "Urano"
+        ],
+        "aspecto": "sextil",
+        "separacion": 64.1,
+        "orbe": 4.1
+      },
+      {
+        "par": [
+          "Marte",
+          "Neptuno"
+        ],
+        "aspecto": "sextil",
+        "separacion": 61.5,
+        "orbe": 1.5
+      },
+      {
+        "par": [
+          "Júpiter",
+          "Saturno"
+        ],
+        "aspecto": "sextil",
+        "separacion": 56.8,
+        "orbe": 3.2
+      },
+      {
+        "par": [
+          "Júpiter",
+          "Urano"
+        ],
+        "aspecto": "oposición",
+        "separacion": 177.3,
+        "orbe": 2.7
+      },
+      {
+        "par": [
+          "Saturno",
+          "Urano"
+        ],
+        "aspecto": "trígono",
+        "separacion": 125.8,
+        "orbe": 5.8
+      }
+    ],
+    "figuras": [],
+    "tension": 0.025732,
+    "pares_tension_top": [
+      {
+        "peso": 0.006265,
+        "par": [
+          "Venus",
+          "Júpiter"
+        ],
+        "separacion": 106.6
+      },
+      {
+        "peso": 0.003977,
+        "par": [
+          "Tierra",
+          "Júpiter"
+        ],
+        "separacion": 118.6
+      },
+      {
+        "peso": 0.003298,
+        "par": [
+          "Mercurio",
+          "Júpiter"
+        ],
+        "separacion": 70.0
+      },
+      {
+        "peso": 0.003285,
+        "par": [
+          "Venus",
+          "Tierra"
+        ],
+        "separacion": 134.9
+      },
+      {
+        "peso": 0.002144,
+        "par": [
+          "Mercurio",
+          "Venus"
+        ],
+        "separacion": 36.6
+      }
+    ]
+  },
+  {
+    "fecha": "2024-05-10",
+    "etiqueta_repo": "PARADE desfile 6 planetas <90° (mayo 2024)",
+    "longitudes": {
+      "Mercurio": 284.9,
+      "Venus": 33.8,
+      "Tierra": 230.0,
+      "Marte": 337.5,
+      "Júpiter": 57.2,
+      "Saturno": 341.8,
+      "Urano": 52.7,
+      "Neptuno": 357.4
+    },
+    "aspectos_orbe6": [
+      {
+        "par": [
+          "Mercurio",
+          "Tierra"
+        ],
+        "aspecto": "sextil",
+        "separacion": 54.9,
+        "orbe": 5.1
+      },
+      {
+        "par": [
+          "Mercurio",
+          "Saturno"
+        ],
+        "aspecto": "sextil",
+        "separacion": 56.9,
+        "orbe": 3.1
+      },
+      {
+        "par": [
+          "Venus",
+          "Marte"
+        ],
+        "aspecto": "sextil",
+        "separacion": 56.3,
+        "orbe": 3.7
+      },
+      {
+        "par": [
+          "Tierra",
+          "Urano"
+        ],
+        "aspecto": "oposición",
+        "separacion": 177.2,
+        "orbe": 2.8
+      },
+      {
+        "par": [
+          "Marte",
+          "Saturno"
+        ],
+        "aspecto": "conjunción",
+        "separacion": 4.3,
+        "orbe": 4.3
+      },
+      {
+        "par": [
+          "Júpiter",
+          "Urano"
+        ],
+        "aspecto": "conjunción",
+        "separacion": 4.5,
+        "orbe": 4.5
+      },
+      {
+        "par": [
+          "Júpiter",
+          "Neptuno"
+        ],
+        "aspecto": "sextil",
+        "separacion": 59.9,
+        "orbe": 0.1
+      },
+      {
+        "par": [
+          "Urano",
+          "Neptuno"
+        ],
+        "aspecto": "sextil",
+        "separacion": 55.4,
+        "orbe": 4.6
+      }
+    ],
+    "figuras": [
+      {
+        "figura": "desfile",
+        "planetas": [
+          "Marte",
+          "Saturno",
+          "Neptuno",
+          "Venus",
+          "Urano",
+          "Júpiter"
+        ],
+        "n_planetas": 6,
+        "arco_grados": 79.8
+      }
+    ],
+    "tension": 0.020571,
+    "pares_tension_top": [
+      {
+        "peso": 0.003351,
+        "par": [
+          "Mercurio",
+          "Venus"
+        ],
+        "separacion": 108.9
+      },
+      {
+        "peso": 0.00291,
+        "par": [
+          "Venus",
+          "Júpiter"
+        ],
+        "separacion": 23.4
+      },
+      {
+        "peso": 0.002837,
+        "par": [
+          "Mercurio",
+          "Júpiter"
+        ],
+        "separacion": 132.3
+      },
+      {
+        "peso": 0.001949,
+        "par": [
+          "Mercurio",
+          "Tierra"
+        ],
+        "separacion": 54.9
+      },
+      {
+        "peso": 0.001562,
+        "par": [
+          "Júpiter",
+          "Saturno"
+        ],
+        "separacion": 75.5
+      }
+    ]
+  },
+  {
+    "fecha": "2014-01-07",
+    "etiqueta_repo": "sin figura; alineación Stefani S=0,998, evento menor",
+    "longitudes": {
+      "Mercurio": 305.5,
+      "Venus": 104.5,
+      "Tierra": 106.9,
+      "Marte": 158.1,
+      "Júpiter": 105.4,
+      "Saturno": 226.0,
+      "Urano": 11.4,
+      "Neptuno": 334.6
+    },
+    "aspectos_orbe6": [
+      {
+        "par": [
+          "Mercurio",
+          "Urano"
+        ],
+        "aspecto": "sextil",
+        "separacion": 65.9,
+        "orbe": 5.9
+      },
+      {
+        "par": [
+          "Venus",
+          "Tierra"
+        ],
+        "aspecto": "conjunción",
+        "separacion": 2.4,
+        "orbe": 2.4
+      },
+      {
+        "par": [
+          "Venus",
+          "Júpiter"
+        ],
+        "aspecto": "conjunción",
+        "separacion": 0.9,
+        "orbe": 0.9
+      },
+      {
+        "par": [
+          "Venus",
+          "Saturno"
+        ],
+        "aspecto": "trígono",
+        "separacion": 121.5,
+        "orbe": 1.5
+      },
+      {
+        "par": [
+          "Venus",
+          "Urano"
+        ],
+        "aspecto": "cuadratura",
+        "separacion": 93.1,
+        "orbe": 3.1
+      },
+      {
+        "par": [
+          "Tierra",
+          "Júpiter"
+        ],
+        "aspecto": "conjunción",
+        "separacion": 1.5,
+        "orbe": 1.5
+      },
+      {
+        "par": [
+          "Tierra",
+          "Saturno"
+        ],
+        "aspecto": "trígono",
+        "separacion": 119.1,
+        "orbe": 0.9
+      },
+      {
+        "par": [
+          "Tierra",
+          "Urano"
+        ],
+        "aspecto": "cuadratura",
+        "separacion": 95.5,
+        "orbe": 5.5
+      },
+      {
+        "par": [
+          "Marte",
+          "Neptuno"
+        ],
+        "aspecto": "oposición",
+        "separacion": 176.5,
+        "orbe": 3.5
+      },
+      {
+        "par": [
+          "Júpiter",
+          "Saturno"
+        ],
+        "aspecto": "trígono",
+        "separacion": 120.6,
+        "orbe": 0.6
+      },
+      {
+        "par": [
+          "Júpiter",
+          "Urano"
+        ],
+        "aspecto": "cuadratura",
+        "separacion": 94.0,
+        "orbe": 4.0
+      }
+    ],
+    "figuras": [],
+    "tension": 0.011112,
+    "pares_tension_top": [
+      {
+        "peso": 0.001389,
+        "par": [
+          "Mercurio",
+          "Venus"
+        ],
+        "separacion": 159.0
+      },
+      {
+        "peso": 0.001355,
+        "par": [
+          "Mercurio",
+          "Júpiter"
+        ],
+        "separacion": 159.9
+      },
+      {
+        "peso": 0.001281,
+        "par": [
+          "Júpiter",
+          "Saturno"
+        ],
+        "separacion": 120.6
+      },
+      {
+        "peso": 0.001248,
+        "par": [
+          "Venus",
+          "Saturno"
+        ],
+        "separacion": 121.5
+      },
+      {
+        "peso": 0.000886,
+        "par": [
+          "Tierra",
+          "Saturno"
+        ],
+        "separacion": 119.1
+      }
+    ]
+  }
+]
