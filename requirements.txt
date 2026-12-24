@@ -21,6 +21,9 @@ requests>=2.26.0
 astropy>=5.0.0
 astroquery>=0.4.6
 
+# Efemérides JPL DE440s para src/ftrt_reproducible.py
+skyfield>=1.48
+
 # Jupyter notebook support (optional)
 jupyter>=1.0.0
 ipython>=7.0.0
