@@ -1,352 +1,159 @@
-# 🌌 Sistema FTRT - Validación Científica
+# FTRT — Validación científica
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![Status: Research](https://img.shields.io/badge/status-research-orange.svg)]()
+Fuerzas de Marea Relativas Totales (FTRT): ¿se relacionan las
+configuraciones planetarias, medidas como marea gravitatoria sobre el Sol,
+con las grandes tormentas solares? Este repositorio contrasta esa hipótesis
+con una definición cerrada y reproducible. Crear para aprender y refutar
+teorías: una idea casi nunca sale a la primera; necesita trabajo y
+afinación.
 
-**Fuerzas de Marea Relativas Totales (FTRT) - Análisis de Correlación con Actividad Solar**
+## Estado real (diciembre de 2026)
 
----
+La definición vigente es el **FTRT reproducible** de
+[`docs/ftrt_reproducible.md`](docs/ftrt_reproducible.md), incorporada en el
+PR #2. Sustituye al índice anterior del repositorio, cuyos valores no eran
+reproducibles desde el código: procedían de un dataset simulado estimado a
+mano (ver [`data/historia/README.md`](data/historia/README.md), donde ese
+dataset se conserva como historia).
 
-## 🎯 Objetivo del Proyecto
+Consecuencias, sin maquillar:
 
-Este proyecto investiga científicamente si las configuraciones planetarias, medidas mediante el índice FTRT (Fuerzas de Marea Relativas Totales), correlacionan con eventos de tormentas solares mayores.
+- La correlación positiva que se anunciaba antes (r = 0,64 frente a
+  magnitud; r = 0,79 frente a log-magnitud) era del dataset simulado, no de
+  la marea real. **No debe citarse como resultado.**
+- Los antiguos niveles de alerta (NORMAL < 1,5, CRÍTICO > 2,5, EXTREMO >
+  4,0) pertenecían a ese índice registrado y **no se heredan**: en la escala
+  física el FTRT escalar varía entre 0,88 y 1,21. Hoy este proyecto **no
+  tiene niveles de alerta válidos** y no debe usarse para alertar de nada.
+  Si algún día se adoptan umbrales, habrá que reconstruirlos desde la
+  distribución (p. ej. percentiles), no heredarlos.
+- Documentos y páginas anteriores a la definición reproducible (parte de
+  `docs/`, los notebooks exploratorios y el código histórico de `src/`)
+  pueden seguir mencionando la fórmula y los umbrales antiguos. La fuente
+  vigente es `docs/ftrt_reproducible.md`; el resto es andamiaje e historia
+  reutilizables, no la definición actual.
 
-**En honor a Alexander Leonidovich Chizhevsky (1897-1964)**, pionero de la heliobiología quien documentó correlaciones entre ciclos solares y eventos históricos terrestres, y quien sufrió 16 años de Gulag por defender sus ideas científicas.
+## Qué es el FTRT reproducible
 
----
+Efemérides JPL DE440s vía [skyfield](https://rhodesmill.org/skyfield/) (la
+misma familia de efemérides que sirve JPL Horizons), posiciones
+heliocéntricas a las 12:00 UTC del día del evento. Para cada planeta *i*:
 
-## 📚 Marco Teórico
+```text
+mu_i = (M_i / M_J) / (d_i / UA)^3        n_i = unitario Sol→planeta
 
-### Hipótesis Central
-
-Las fuerzas de marea gravitacionales ejercidas por los planetas sobre el Sol, cuando alcanzan configuraciones específicas (conjunciones, oposiciones, cuadraturas), pueden correlacionar con incrementos en la actividad solar.
-
-### Fórmula FTRT
-
-```
-FTRT = Σ (M_planeta × R_☉) / d_planeta³
-```
-
-Donde:
-- `M_planeta` = Masa del planeta (en masas de Júpiter)
-- `R_☉` = Radio del Sol (696,000 km)
-- `d_planeta` = Distancia planeta-Sol (en AU)
-
-### Niveles de Alerta
-
-| Nivel | Rango FTRT | Interpretación |
-|-------|------------|----------------|
-| 🟢 **NORMAL** | < 1.5 | Actividad solar típica |
-| 🟡 **ELEVADO** | 1.5 - 2.5 | Posible actividad incrementada |
-| 🟠 **CRÍTICO** | 2.5 - 4.0 | Alta probabilidad de tormentas |
-| 🔴 **EXTREMO** | > 4.0 | Evento excepcional esperado |
-
----
-
-## 🔬 Metodología Científica
-
-### Fuentes de Datos
-
-1. **Posiciones Planetarias**: NASA JPL Horizons System
-2. **Eventos Solares**: NOAA Space Weather Prediction Center
-3. **Índice Geomagnético**: GFZ German Research Centre for Geosciences
-
-### Eventos Históricos Analizados (n=13)
-
-| Fecha | Evento | Magnitud | Kp | FTRT Calculado |
-|-------|--------|----------|----|----|
-| 1859-09-01 | Carrington Event | X45+ | 9 | 3.21* |
-| 1989-03-13 | Quebec Blackout | X15 | 9 | 2.80* |
-| 2003-10-28 | Halloween Storm | X17.2 | 9 | 4.87* |
-| 2003-11-04 | Halloween 2 | X28 | 9 | 4.65* |
-| 2024-05-10 | May 2024 Storm | X5.8 | 9 | 1.34* |
-
-*Valores calculados con el sistema. Ver resultados completos en `/results/`
-
-### Análisis Estadísticos Realizados
-
-- ✅ Correlación de Pearson con test de significancia
-- ✅ Bootstrap (10,000 iteraciones) para intervalos de confianza
-- ✅ Test de permutación para validación de p-value
-- ✅ Análisis de outliers (residuales y z-scores)
-- ✅ Validación cruzada (k-fold) para poder predictivo
-- ✅ Análisis de regresión lineal
-
----
-
-## 📁 Estructura del Proyecto
-
-```
-FTRT-Scientific-Validation/
-│
-├── README.md                          # Este archivo
-├── LICENSE                            # Licencia MIT
-├── requirements.txt                   # Dependencias Python
-│
-├── src/
-│   ├── ftrt_calculator.py            # Calculadora FTRT con JPL Horizons
-│   ├── ftrt_advanced_analysis.py     # Análisis estadístico avanzado
-│   └── utils.py                       # Funciones auxiliares
-│
-├── data/
-│   ├── historical_events.csv         # Eventos solares verificados
-│   └── ftrt_results.csv               # Resultados calculados
-│
-├── results/
-│   ├── ftrt_validation_results.csv   # Dataset completo con FTRT
-│   ├── ftrt_statistical_report.txt   # Reporte estadístico
-│   └── ftrt_analysis.png              # Visualizaciones
-│
-├── notebooks/
-│   └── FTRT_Exploratory_Analysis.ipynb  # Jupyter notebook interactivo
-│
-└── docs/
-    ├── methodology.md                 # Metodología detallada
-    ├── chizhevsky_legacy.md          # Sobre A.L. Chizhevsky
-    └── references.md                  # Referencias científicas
+FTRT-E (escalar)   = Σ mu_i
+FTRT-V (vectorial) = | Σ mu_i · n_i |
+FTRT-T (tensorial) = || Σ mu_i · (3 n_i n_iᵀ − I) ||_F / √6
+Coherencia C       = FTRT-T / FTRT-E ∈ [0, 1]
 ```
 
----
+Normalización por `mu_ref = Σ (M_i/M_J)/(a_i/UA)^3` (semiejes mayores), de
+modo que FTRT-E ≈ 1 en condiciones típicas. Conjunto primario: los 8
+planetas (`todos8`). Mercurio entra porque su marea media es ~43 % de la de
+Venus; excluirlo «por masa insignificante» era un error silencioso. La Luna
+no entra como cuerpo aparte: la Tierra se toma como baricentro Tierra–Luna
+con la masa del sistema. Sensibilidades declaradas: `nucleo4`, `repo6` y
+`v-e-j` (Venus–Tierra–Júpiter).
 
-## 🚀 Instalación y Uso
+## Resultados honestos (16 eventos)
 
-### Requisitos
+Ninguna definición reproducible sostiene la señal positiva del índice
+registrado. Contraste frente a log₁₀(magnitud), n = 16:
 
-- Python 3.8+
-- pip
+| Variable | r de Pearson | p (permutación) | Lectura |
+|---|---|---|---|
+| FTRT-E (escalar, intención original) | −0,13 | 0,64 | Sin correlación |
+| FTRT-V (vectorial) | −0,55 | 0,027 | Signo contrario: los eventos mayores caen cuando la suma direccional se cancela |
+| FTRT-T (tensorial) | −0,42 | 0,11 | Negativo, no significativo |
+| Coherencia C | −0,45 | 0,080 | Negativa, no significativa |
+| Distancia Sol–baricentro real | +0,49 | 0,055 | Sugerente, no probada |
 
-### Instalación
+Cautela obligada: se contrastaron 21 variables; con corrección de
+Bonferroni (p < 0,0024) **ninguna** definición reproducible es
+significativa. La señal negativa de FTRT-V es una pista para preregistrar,
+no un descubrimiento.
+
+Siguiente afinación prevista: eventos de clima espacial de NASA DONKI con
+días de control emparejados por fase del ciclo de Schwabe, con la hipótesis
+preregistrada antes de mirar (signo negativo para FTRT-V/C, positivo para
+la distancia al baricentro). El detector de geometría asociado a esa línea
+es trabajo en curso y **todavía no forma parte de `main`**; si entra, lo
+hará en su propio PR, con su preregistro y sus resultados.
+
+## Cómo ejecutar
+
+Requisitos: Python 3.8+ (ver `requirements.txt`). Para el cálculo
+reproducible basta el mínimo:
 
 ```bash
-# Clonar el repositorio
-git clone https://github.com/tuusuario/FTRT-Scientific-Validation.git
-cd FTRT-Scientific-Validation
+pip install skyfield numpy scipy
+python src/ftrt_reproducible.py
+```
 
-# Crear entorno virtual (recomendado)
+La primera vez descarga `de440s.bsp` (~32 MB) a `~/.cache/ftrt-ephemeris`.
+Lee el dataset registrado archivado en `data/historia/` y regenera
+`data/eventos_ftrt_reproducible.csv` y
+`results/resultados_ftrt_reproducible.json`, con semilla fija 20261223.
+
+Para el entorno completo (notebooks, estadística, visualización):
+
+```bash
 python -m venv venv
-source venv/bin/activate  # En Windows: venv\Scripts\activate
-
-# Instalar dependencias
+source venv/bin/activate        # En Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-### Uso Básico
+Nota: `run_ftrt.py` es por ahora un stub que solo imprime `READY` y la
+versión de Python; no es el punto de entrada del cálculo. El cálculo
+vigente es `src/ftrt_reproducible.py`.
 
-#### 1. Calcular FTRT para una fecha específica
+## Estructura
 
-```python
-from src.ftrt_calculator import FTRTCalculator
-
-calculator = FTRTCalculator()
-result = calculator.calculate_ftrt('2024-05-10')
-
-print(f"FTRT: {result['ftrt_total']:.2f}")
-print(f"Nivel: {result['alert_level']}")
+```text
+.
+├── src/
+│   ├── ftrt_reproducible.py       # Cálculo vigente (DE440s, E/V/T/C)
+│   ├── ftrt_calculator.py         # Código histórico, anterior a la definición reproducible
+│   ├── ftrt_advanced_analysis.py  # Andamiaje estadístico histórico
+│   └── utils.py                   # Utilidades históricas
+├── data/
+│   ├── eventos_ftrt_reproducible.csv  # 16 eventos, valores reproducibles
+│   ├── historical_events.csv
+│   ├── ftrt_results.csv           # Índice registrado (ver data/historia/)
+│   └── historia/                  # Dataset registrado archivado como historia
+├── results/
+│   ├── resultados_ftrt_reproducible.json
+│   └── …                          # Informes de la etapa anterior
+├── notebooks/                     # Exploración (etapa anterior; ver nota de estado)
+├── docs/
+│   ├── ftrt_reproducible.md       # Definición y resultados vigentes
+│   ├── methodology.md             # Documentación de la etapa anterior
+│   ├── chizhevsky_legacy.md
+│   ├── references.md
+│   └── index.html                 # Página del proyecto (etapa anterior)
+├── requirements.txt
+├── run_ftrt.py                    # Stub: solo imprime READY
+└── .github/dependabot.yml         # Actualizaciones agrupadas (pip y GitHub Actions)
 ```
 
-#### 2. Validar contra eventos históricos
+## Contribuir
 
-```bash
-python src/ftrt_calculator.py
-```
+Ver [`CONTRIBUTING.md`](CONTRIBUTING.md). En particular: cualquier cambio
+en la definición del índice o en el contraste debe venir con la hipótesis
+declarada antes de mirar los datos y con resultados reproducibles desde el
+código, salgan positivos, negativos o nulos. Los resultados que refutan
+también se publican: eso es el trabajo.
 
-Esto calculará FTRT para todos los eventos históricos y generará:
-- `results/ftrt_validation_results.csv`
-- Estadísticas de correlación en consola
+## Referencias
 
-#### 3. Análisis estadístico completo
+- [`docs/ftrt_reproducible.md`](docs/ftrt_reproducible.md) — definición
+  cerrada, uso y resultados.
+- [`docs/references.md`](docs/references.md) — literatura y fuentes.
+- [`docs/chizhevsky_legacy.md`](docs/chizhevsky_legacy.md) — el legado de
+  Alexander Leonidovich Chizhevsky (1897–1964), a cuya memoria está
+  dedicado este proyecto.
 
-```bash
-python src/ftrt_advanced_analysis.py
-```
+## Licencia
 
-Genera:
-- Bootstrap de correlación
-- Test de permutación
-- Análisis de outliers
-- Visualizaciones (`results/ftrt_analysis.png`)
-- Reporte completo (`results/ftrt_statistical_report.txt`)
-
----
-
-## 📊 Resultados Preliminares
-
-### ⚠️ IMPORTANTE: Resultados en Desarrollo
-
-Los resultados actuales son **preliminares** y están siendo validados. Los valores FTRT mostrados fueron calculados con aproximaciones iniciales.
-
-**Estado Actual del Análisis:**
-
-- ✅ Metodología definida y documentada
-- ✅ Sistema de cálculo implementado
-- 🔄 Integración con JPL Horizons en progreso
-- 🔄 Validación con dataset completo pendiente
-- ⏳ Resultados estadísticos finales: En desarrollo
-
-### Compromiso con la Transparencia
-
-Siguiendo el ejemplo de Chizhevsky, este proyecto se compromete a:
-
-1. **Reportar resultados honestos** sean favorables o desfavorables
-2. **Documentar todas las limitaciones** del análisis
-3. **Publicar código abierto** para reproducibilidad
-4. **Aceptar refutación** si los datos no apoyan la hipótesis
-
----
-
-## 🤝 Contribuciones
-
-Las contribuciones son bienvenidas, especialmente:
-
-- 🔍 Revisión de metodología estadística
-- 📊 Expansión del dataset histórico
-- 🔬 Validación independiente de cálculos
-- 📝 Mejoras en documentación
-- 🐛 Reporte de bugs
-
-### Cómo Contribuir
-
-1. Fork el proyecto
-2. Crea una rama para tu feature (`git checkout -b feature/AmazingFeature`)
-3. Commit tus cambios (`git commit -m 'Add AmazingFeature'`)
-4. Push a la rama (`git push origin feature/AmazingFeature`)
-5. Abre un Pull Request
-
----
-
-## 📖 Limitaciones Conocidas
-
-Este estudio reconoce las siguientes limitaciones:
-
-1. **Muestra pequeña**: n=13 eventos (ideal: n≥30)
-2. **Mecanismo físico**: No se ha demostrado el mecanismo causal
-3. **Factores confundentes**: Ciclo solar de 11 años, manchas solares
-4. **Precisión de cálculo**: Dependiente de la calidad de datos de efemérides
-5. **Correlación ≠ Causalidad**: Una correlación no prueba causa-efecto
-
----
-
-## 🎓 Referencias
-
-### Trabajos de A.L. Chizhevsky
-
-- Chizhevsky, A.L. (1976). *Physical Factors of the Historical Process*. Cycles Research Institute.
-- Chizhevsky, A.L. (1973). *The Terrestrial Echo of Solar Storms*. USSR Academy of Sciences.
-
-### Literatura Científica Relevante
-
-- Landscheidt, T. (2003). *New Little Ice Age Instead of Global Warming?* Energy & Environment, 14(2-3).
-- Wolff, C.L. & Patrone, P.N. (2010). *A new way that planets can affect the sun*. Solar Physics, 266(1).
-- Scafetta, N. (2012). *Does the Sun work as a nuclear fusion amplifier of planetary tidal forcing?* Journal of Atmospheric and Solar-Terrestrial Physics, 81-82.
-
-### Fuentes de Datos
-
-- JPL Horizons System: https://ssd.jpl.nasa.gov/horizons/
-- NOAA Space Weather: https://www.swpc.noaa.gov/
-- SILSO Sunspot Data: https://www.sidc.be/silso/
-
----
-
-## 📄 Licencia
-
-Este proyecto está licenciado bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) para detalles.
-
-La Licencia MIT permite:
-- ✅ Uso comercial
-- ✅ Modificación
-- ✅ Distribución
-- ✅ Uso privado
-
-Con la condición de:
-- 📝 Incluir el aviso de copyright
-- 📝 Incluir la licencia MIT
-
----
-
-## 🌟 Reconocimientos
-
-### Alexander Leonidovich Chizhevsky (1897-1964)
-
-Este proyecto honra la memoria de Chizhevsky, quien:
-
-- Fundó la heliobiología como disciplina científica
-- Documentó correlaciones entre ciclos solares y eventos terrestres
-- Fue encarcelado 8 años y enviado al Gulag otros 8 años (1942-1958)
-- Mantuvo su integridad científica pese a la persecución
-- Fue rehabilitado parcialmente antes de su muerte en 1964
-
-> *"La sinceridad en la ciencia es más importante que cualquier descubrimiento conveniente."*  
-> — Espíritu de A.L. Chizhevsky
-
-### Agradecimientos
-
-- NASA JPL por los datos de efemérides
-- NOAA por los datos de actividad solar
-- La comunidad científica de código abierto
-- Todos los contribuidores a este proyecto
-
----
-
-## 📧 Contacto
-
-**Proyecto Lead**: Benjamin Cabeza Duran  
-**Email**: ia.mechmind@gmail.com  
-**GitHub**: [@mechmind-dwv](https://github.com/mechmind-dwv)
-
-**Issues y Discusiones**: [GitHub Issues](https://github.com/tuusuario/FTRT-Scientific-Validation/issues)
-
----
-
-## 📈 Estado del Proyecto
-
-- [x] Definición de hipótesis
-- [x] Implementación de cálculo FTRT
-- [x] Sistema de análisis estadístico
-- [x] Documentación inicial
-- [ ] Integración completa con JPL Horizons
-- [ ] Validación con n≥30 eventos
-- [ ] Análisis de días sin tormenta (control negativo)
-- [ ] Comparación con modelos NOAA existentes
-- [ ] Peer review informal
-- [ ] Pre-print en arXiv (si resultados significativos)
-- [ ] Publicación en revista arbitrada (objetivo final)
-
----
-
-## 🔮 Roadmap Futuro
-
-### Corto Plazo (3 meses)
-- Completar integración JPL Horizons
-- Expandir dataset a 50+ eventos
-- Validación estadística completa
-
-### Mediano Plazo (6 meses)
-- Análisis de falsos positivos/negativos
-- Comparación con modelos predictivos existentes
-- Dashboard interactivo web
-
-### Largo Plazo (1 año)
-- Sistema de predicción en tiempo real
-- API pública
-- Colaboración con instituciones científicas
-
----
-
-<div align="center">
-
-### ⭐ Si este proyecto te parece valioso, considera darle una estrella
-
-### 🌍 La ciencia avanza cuando compartimos conocimiento abiertamente
-
-**"La verdad es más valiosa que cualquier teoría conveniente."**
-
-*En memoria de Alexander Leonidovich Chizhevsky*  
-*1897 - 1964*
-
-</div>
-
----
-
-**Última actualización**: Diciembre 2025  
-**Versión**: 0.1.0 (Alpha - Investigación en Curso)
+MIT. Ver [`LICENSE`](LICENSE).
