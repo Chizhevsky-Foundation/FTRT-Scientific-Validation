@@ -36,7 +36,7 @@ jobs:
 
           for path in glob.glob("**/*.ipynb", recursive=True):
               with open(path, encoding="utf-8") as fh:
-                 json.load(fh)
+                  json.load(fh)
               print("notebook OK:", path)
 
           with open(".github/dependabot.yml", encoding="utf-8") as fh:
@@ -44,3 +44,40 @@ jobs:
           assert config["version"] == 2 and config["updates"]
           print("dependabot.yml OK")
           PY
+
+  reproducibilidad:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Efemérides JPL DE440s (~32 MB): se descargan una vez y quedan
+      # en caché entre corridas. La clave es fija porque de440s.bsp
+      # es inmutable; si algún día se cambia de efemérides, subir la
+      # versión de la clave (v1 -> v2).
+      - name: Caché de efemérides JPL (de440s.bsp)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ftrt-ephemeris
+          key: ftrt-ephemeris-de440s-v1
+          restore-keys: |
+            ftrt-ephemeris-de440s-
+
+      - name: Instalar dependencias mínimas del cálculo reproducible
+        run: pip install skyfield numpy scipy
+
+      # El script regenera data/ y results/ dentro del checkout
+      # efímero de CI: no se commitea nada (permisos contents: read).
+      # Se guarda el CSV publicado y se exige que el regenerado sea
+      # idéntico; si difiere, el job cae y muestra el diff.
+      - name: Regenerar FTRT y verificar contra el CSV publicado
+        run: |
+          cp data/eventos_ftrt_reproducible.csv /tmp/eventos_publicado.csv
+          python src/ftrt_reproducible.py
+          sha256sum /tmp/eventos_publicado.csv data/eventos_ftrt_reproducible.csv
+          diff -u /tmp/eventos_publicado.csv data/eventos_ftrt_reproducible.csv
+          echo "CSV regenerado idéntico al publicado"
