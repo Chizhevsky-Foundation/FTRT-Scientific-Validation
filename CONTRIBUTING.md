@@ -47,7 +47,7 @@ Este proyecto honra el legado de Alexander Leonidovich Chizhevsky, quien defendi
 
 **Entorno:**
 - OS: [Windows 10 / Ubuntu 20.04 / macOS 12]
-- Python: [3.9.5]
+- Python: [3.12+]
 - Versión FTRT: [commit hash o tag]
 
 **Logs/Errores:**
@@ -526,4 +526,33 @@ Gracias por considerar contribuir a este proyecto. Cada línea de código, cada 
 
 ---
 
-**Última actualización**: Diciembre 2025
+**Última actualización**: Diciembre 2026
+
+
+---
+
+## 🔬 Crear para refutar: reglas de la casa (2026)
+
+Este repositorio contrasta una hipótesis; no la vende. Quien contribuya
+ciencia aquí acepta el orden de trabajo de la Fundación:
+
+1. **Definición cerrada antes de mirar.** Toda magnitud nueva se define
+   por escrito (fórmula, efemérides, conjunto de planetas, normalización)
+   antes de contrastarla. Si la definición cambia tras ver el resultado,
+   se declara como afinación nueva, no se reescribe la historia.
+2. **Preregistro cuando hay contraste.** Hipótesis con signo, controles,
+   criterios de refutación y corrección por comparaciones múltiples se
+   escriben antes de descargar o mirar los datos nuevos (ver
+   `docs/geometria/PREREGISTRO-*.md` como ejemplo).
+3. **Reproducibilidad.** Script ejecutable, datos o cómo regenerarlos, y
+   resultados que otra persona pueda repetir byte a byte donde el formato
+   lo permita. Nada de números de adorno: si una cifra no sale de un
+   cálculo ejecutado, no entra.
+4. **Resultados honestos.** Lo que cae se documenta como caído, con la
+   misma visibilidad que lo que se sostiene. Refutar limpio es construir.
+5. **PRs pequeños.** Un cambio por PR, descripción sobria en español,
+   sin fusionar sin revisión del mantenedor. Construir, no borrar: solo
+   salen ficheros corruptos, duplicados o inválidos; lo dudoso se
+   conserva y se marca como duda.
+6. **Python 3.12+.** Es el suelo desde el PR #8 (numpy 2.5.5 exige
+   3.12–3.15); no se mantiene compatibilidad con Python viejo.

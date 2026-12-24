@@ -1,0 +1,40 @@
+name: "🐛 Bug o error reproducible"
+description: "Algo no corre, no reproduce o da un resultado distinto al publicado."
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por reportar. En esta casa un bug bien descrito es medio arreglo:
+        di qué ejecutaste, con qué datos y qué salió.
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: "Qué pasa"
+      description: "Descripción clara y breve del problema."
+    validations:
+      required: true
+  - type: textarea
+    id: reproduccion
+    attributes:
+      label: "Cómo reproducirlo"
+      description: "Comandos exactos, fichero y datos de entrada."
+      placeholder: "python src/ftrt_reproducible.py …"
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: "Qué esperabas y qué salió"
+      description: "Resultado esperado frente a resultado real; pega el traceback completo si lo hay."
+    validations:
+      required: true
+  - type: input
+    id: entorno
+    attributes:
+      label: "Entorno"
+      description: "Sistema operativo y versión de Python (suelo del repo: 3.12+)."
+      placeholder: "Android/Termux, Python 3.13"
+    validations:
+      required: true
